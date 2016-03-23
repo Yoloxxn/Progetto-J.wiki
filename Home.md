@@ -9,4 +9,4 @@ Altri elementi:
 
 ## CASI D'USO
 
-* [Acquisto Prodotto (PRINCIPALE)](use-case-buy-product)
+* [Acquisto Prodotto (PRINCIPALE)](Use Case Buy Product)
