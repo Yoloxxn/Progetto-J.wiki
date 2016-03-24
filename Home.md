@@ -10,3 +10,6 @@ Altri elementi:
 ## CASI D'USO
 
 * [Acquisto Prodotto (PRINCIPALE)](Use Case Buy Product)
+* [Configurazione da pannello remoto](Use Case Configure by Remote Console)
+* [Visionare richieste di ricarica](Use Case View Charge Request)
+* [Visionare statistiche](Use Case View Statistics)
