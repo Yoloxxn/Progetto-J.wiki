@@ -1,0 +1,1 @@
+# CASO D'USO - Configurazione da Pannello Remoto
