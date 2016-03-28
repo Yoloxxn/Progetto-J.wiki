@@ -12,7 +12,7 @@
 
 4- il sistema verifica che i soldi sono almeno uguale al prezzo del prodotto
 
-    4-1- il sistema gestisce i casi in cui i soldi introdotti sono meno/uguale o superiore al prezzo del prodotto
+   4-1- il sistema gestisce i casi in cui i soldi introdotti sono meno/uguale o superiore al prezzo del prodotto
 
 5- il cliente seleziona di nuovo il prodotto desiderato
 
