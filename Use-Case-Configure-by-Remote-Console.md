@@ -1,1 +1,3 @@
-# CASO D'USO - Configurazione da Pannello Remoto
+# CASO D'USO - Configurazione della miscela dei prodotti
+
+TODO
