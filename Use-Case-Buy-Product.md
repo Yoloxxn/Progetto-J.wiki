@@ -14,7 +14,10 @@
 4- il cliente conferma la sua scelta
 
   4-1- il sistema verifica i soldi
+   
     4-1-1- nel caso in cui i soldi introdotti sono uguali al prezzo del prodotto il sistema eroga il prodotto
+   
     4-1-2- nel caso in cui i soldi introdotti sono superiori al prezzo del prodotto il sistema eroga il prodotto e da il resto
+    
     4-1-3- nel caso in cui i soldi introdotti sono insufficienti il sistema restituisce i soldi e non erogata il prodotto.
    
