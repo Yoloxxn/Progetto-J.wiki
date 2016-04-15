@@ -1,1 +1,0 @@
-![http://imgur.com/IhDMhC3](http://imgur.com/IhDMhC3)
